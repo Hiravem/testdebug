@@ -1,0 +1,14 @@
+E:\git\testdebug\bin\Debug\net10.0\testdebug.exe
+E:\git\testdebug\bin\Debug\net10.0\testdebug.deps.json
+E:\git\testdebug\bin\Debug\net10.0\testdebug.runtimeconfig.json
+E:\git\testdebug\bin\Debug\net10.0\testdebug.dll
+E:\git\testdebug\bin\Debug\net10.0\testdebug.pdb
+E:\git\testdebug\obj\Debug\net10.0\testdebug.GeneratedMSBuildEditorConfig.editorconfig
+E:\git\testdebug\obj\Debug\net10.0\testdebug.AssemblyInfoInputs.cache
+E:\git\testdebug\obj\Debug\net10.0\testdebug.AssemblyInfo.cs
+E:\git\testdebug\obj\Debug\net10.0\testdebug.csproj.CoreCompileInputs.cache
+E:\git\testdebug\obj\Debug\net10.0\testdebug.dll
+E:\git\testdebug\obj\Debug\net10.0\refint\testdebug.dll
+E:\git\testdebug\obj\Debug\net10.0\testdebug.pdb
+E:\git\testdebug\obj\Debug\net10.0\testdebug.genruntimeconfig.cache
+E:\git\testdebug\obj\Debug\net10.0\ref\testdebug.dll
